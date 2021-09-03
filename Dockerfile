@@ -1,5 +1,5 @@
 # Dockerfile for building Debian packages using current stable repo.
-FROM debian:buster
+FROM debian:bullseye
 
 RUN apt update && apt install -y ca-certificates curl gnupg apt-transport-https
 
