@@ -1,5 +1,5 @@
-# Dockerfile for building Ubuntu packages for the bionic release.
-FROM ubuntu:focal
+# Dockerfile for building Ubuntu packages for the jammy release.
+FROM ubuntu:jammy
 
 RUN apt update && apt install -y ca-certificates curl gnupg apt-transport-https
 
