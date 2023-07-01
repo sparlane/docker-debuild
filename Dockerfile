@@ -3,7 +3,7 @@ FROM ubuntu:focal
 
 RUN apt update && apt install -y ca-certificates curl gnupg apt-transport-https
 
-RUN curl https://apt.canterburyairpatrol.org/repository.key | apt-key add -
+RUN curl https://apt.canterburyairpatrol.org/repository.key -o /etc/apt/trusted.gpg.d/canterburyairpatrol.asc
 
 COPY setup-tz.sh /
 RUN /bin/bash /setup-tz.sh
