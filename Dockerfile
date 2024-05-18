@@ -1,5 +1,5 @@
-# Dockerfile for building Ubuntu packages for the jammy release.
-FROM ubuntu:jammy
+# Dockerfile for building Ubuntu packages for the noble release.
+FROM ubuntu:noble
 
 RUN apt update && apt install -y ca-certificates curl gnupg apt-transport-https
 
