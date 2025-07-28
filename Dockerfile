@@ -1,5 +1,5 @@
 # Dockerfile for building Debian packages using current stable repo.
-FROM debian:bookworm
+FROM debian:trixie
 
 RUN apt update && apt install -y ca-certificates curl gnupg apt-transport-https
 
