@@ -1,5 +1,5 @@
-# Dockerfile for building Ubuntu packages for the noble release.
-FROM ubuntu:noble
+# Dockerfile for building Ubuntu packages for the resolute release.
+FROM ubuntu:resolute
 
 RUN apt update && apt install -y ca-certificates curl gnupg apt-transport-https
 
